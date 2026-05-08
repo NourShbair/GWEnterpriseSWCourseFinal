@@ -8,6 +8,7 @@ import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
 
+@CrossOrigin(origins = "https://localhost:5173")
 @RestController
 @RequestMapping("/api/users")
 public class APIController {
